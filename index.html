@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f40">
+  <meta name="description" id="meta-description" content="Textbook-based Grade 7 and Grade 8 study, revision and practice.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Study Smarter">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Study Smarter | Grade 7–8 Study Desk</title>
+  <link rel="icon" href="assets/educ_logo.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css?v=16">
+  <script src="assets/qrcode-generator.js" defer></script>
+  <script src="app-url-config.js" defer></script>
+  <script src="i18n.js?v=14" defer></script>
+  <script src="data.js?v=14" defer></script>
+  <script src="app.js?v=15" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-nav="home" aria-label="Study Smarter home">
+        <img id="brand-logo" src="assets/educ_logo.png" alt="Study Smarter Grade 7–8">
+        <span class="brand-copy">
+          <strong>Study Smarter</strong>
+          <small id="brand-subtitle">Grade 7–8 Study Desk</small>
+        </span>
+      </a>
+      <label class="language-picker" for="language-select">
+        <span class="visually-hidden" id="language-label">Interface language</span>
+        <select id="language-select" aria-labelledby="language-label">
+          <option value="en">English</option>
+          <option value="am">አማርኛ</option>
+        </select>
+      </label>
+      <nav class="top-nav" id="app-nav" aria-label="Main navigation">
+        <button class="nav-button active" id="nav-subjects" type="button" data-nav="home">Subjects</button>
+        <button class="nav-button" id="nav-progress" type="button" data-nav="progress">My progress</button>
+      </nav>
+      <div class="topbar-note" id="topbar-note">Textbook-based · Installable study app</div>
+    </header>
+
+    <main id="main" class="main-content" tabindex="-1"></main>
+
+    <footer class="footer" id="app-footer">
+      Original revision and practice for the books supplied with this app. Not an official examination.
+    </footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
